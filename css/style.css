@@ -14,6 +14,7 @@ body{
     padding: 0;
     box-sizing: border-box;
     font-family: "Roboto", sans-serif;
+    overflow-x: hidden;
 }
 
 
@@ -50,6 +51,39 @@ body{
 
 .hamburger:hover {
     box-shadow: 10px 10px 20px #a1a29d;
+}
+
+.menu-panel {
+    position: absolute;
+    right: -264px;
+    top: 0;
+    box-sizing: border-box;
+    width: 264px;
+    height: 519px;
+    background-color: var(--primary-color-buttons);
+    font-size: 28px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 32px;
+    transition: right 1s ease-in-out;
+}
+
+.menu-panel ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-panel ul li {
+    margin-bottom: 32px;
+}
+
+.menu-panel ul li a {
+    text-decoration: none;
+    color: var(--primari-color-text-dark);
+}
+
+.menu-panel.active {
+    right: 0;
 }
 
 .line {
@@ -276,6 +310,10 @@ footer {
     .menu-list ul li a:hover {
         transform: scale(1.2);
         text-shadow: 3px 3px 1px #a1a29d;
+    }
+
+    .menu-panel {
+        display: none;
     }
 
     .profile {
@@ -505,7 +543,11 @@ footer {
 
     .logo-span {
     font-size: 48px;
-}
+    }
+
+    .menu-panel {
+        display: none;
+    }
 
 
     .profile {
